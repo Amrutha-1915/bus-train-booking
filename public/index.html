@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Ticket Booking</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+<h1 class="heading">Bus / Train Ticket Booking</h1>
+
+<div class="container">
+
+    <!-- LEFT SIDE -->
+    <div class="box">
+        <h2>Personal Details</h2>
+
+        <div class="field">
+            <label for="name">Name</label>
+            <input type="text" id="name">
+        </div>
+
+        <div class="field">
+            <label for="email">Email</label>
+            <input type="email" id="email">
+        </div>
+
+        <div class="field">
+            <label for="phone">Phone</label>
+            <input type="text" id="phone">
+        </div>
+
+        <div class="field">
+            <label for="journeyDate">Date of Journey</label>
+            <input type="date" id="journeyDate">
+        </div>
+    </div>
+
+    <!-- RIGHT SIDE -->
+    <div class="box">
+        <h2>Booking Details</h2>
+
+        <div class="field">
+            <label for="ticketType">Ticket Type</label>
+            <select id="ticketType" onchange="calculateCost()">
+                <option value="bus">Bus</option>
+                <option value="train">Train</option>
+            </select>
+        </div>
+
+        <div class="field">
+            <label for="tickets">No. of Tickets</label>
+            <input type="number" id="tickets" value="1" min="1" oninput="calculateCost()">
+        </div>
+
+        <p id="costDisplay" class="costBox">Cost per ticket: ₹100 | Total: ₹100</p>
+
+        <div class="field">
+            <label for="payment">Payment Method</label>
+            <select id="payment">
+                <option value="upi">UPI</option>
+                <option value="cash">Cash</option>
+                <option value="netbanking">Net Banking</option>
+            </select>
+        </div>
+
+        <button class="btn" onclick="submitBooking()">Confirm Booking</button>
+    </div>
+</div>
+
+<!-- CONFIRMATION BOX -->
+<div id="confirmationBox" class="ticket hidden"></div>
+
+</body>
+</html>

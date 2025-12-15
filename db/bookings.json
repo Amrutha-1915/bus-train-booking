@@ -1,0 +1,52 @@
+[
+  {
+    "name": "amrutha hr",
+    "email": "amruthahr049@gmail.com",
+    "phone": "08792139219",
+    "journeyDate": "2025-12-11",
+    "ticketType": "bus",
+    "tickets": "1",
+    "payment": "cash",
+    "totalCost": 100
+  },
+  {
+    "name": "amrutha hr",
+    "email": "amruthahr049@gmail.com",
+    "phone": "08792139219",
+    "journeyDate": "2025-12-11",
+    "ticketType": "bus",
+    "tickets": "1",
+    "payment": "cash",
+    "totalCost": 100
+  },
+  {
+    "name": "amrutha hr",
+    "email": "amruthahr049@gmail.com",
+    "phone": "08792139219",
+    "journeyDate": "2025-12-11",
+    "ticketType": "bus",
+    "tickets": "1",
+    "payment": "upi",
+    "totalCost": 100
+  },
+  {
+    "name": "amrutha hr",
+    "email": "amruthahr049@gmail.com",
+    "phone": "08792139219",
+    "journeyDate": "2025-12-11",
+    "ticketType": "bus",
+    "tickets": "1",
+    "payment": "upi",
+    "totalCost": 100
+  },
+  {
+    "name": "",
+    "email": "",
+    "phone": "",
+    "journeyDate": "",
+    "ticketType": "bus",
+    "tickets": "1",
+    "payment": "upi",
+    "totalCost": 100
+  }
+]
